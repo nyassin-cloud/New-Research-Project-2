@@ -20,19 +20,58 @@ Developed a system that automatically animates the time of day based on the user
 
 How to Run It?
 
+Because the tool contains a large amount of code and embedded assets, pasting the entire script into Maya's Script Editor may cause freezing or performance issues.
 Download the weather_studio.py file from this repository.
+
+Installation
+
+Download the Weather_Studio_Maya_Launch.zip file.
+
+Extract the ZIP file to any location on your computer.
+
+Make sure launch_weather_studio.py and weather_studio_full.py are in the same folder.
 
 Open Autodesk Maya.
 
-Navigate to Windows > General Editors > Script Editor.
+Go to Windows > General Editors > Script Editor.
 
-Open the Python tab.
+Switch to the Python tab.
 
-Load the Python script.
+Paste the following code:
 
-Execute the script to launch Weather Studio.
+import runpy
+import os
 
-Select and customize the desired environmental effects using the interface.
+folder = r"C:\Path\To\Weather_Studio_Maya_Launch"
+
+runpy.run_path(
+    os.path.join(folder, "launch_weather_studio.py")
+)
+
+Replace C:\Path\To\Weather_Studio_Maya_Launch with the location where you extracted the files.
+
+Execute the code to launch Weather Studio.
+
+Example
+
+If the folder is located in your Downloads directory, the path might look like this:
+
+folder = r"C:\Users\YourUsername\Downloads\Weather_Studio_Maya_Launch"
+
+Replace YourUsername with your Windows username.
+
+Important Notes
+
+Do not paste the entire Weather Studio script into Maya's Script Editor.
+
+Keep the launcher and main Python script in the same folder.
+
+You can extract the files anywhere on your computer, as long as the folder path in the code matches their location.
+
+The launcher avoids pasting the large script directly into Maya, but performance may still depend on the complexity of your scene and the effects being generated.
+
+
+
 
 One of the biggest things I learned throughout this project is that AI is not as intelligent. While it can be a helpful tool, it often struggles to follow specific instructions and understand artistic intentions. This experience also helped me understand the difference between using technology to support creativity and relying on it to replace creativity. With Weather Studio, I wanted to develop something that simplifies technical tasks while allowing artists to maintain full creative control over their work. I also learned that developing a tool is not only about adding functionality but also about considering how users interact with it. As the number of features increased, I realized the importance of organizing the interface in a way that remains accessible but also detailed.
 
