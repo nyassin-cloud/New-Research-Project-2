@@ -25,38 +25,31 @@ Download the weather_studio.py file from this repository.
 
 Installation
 
-Download the Weather_Studio_Maya_Launch.zip file.
-
-Extract the ZIP file to any location on your computer.
-
-Make sure launch_weather_studio.py and weather_studio_full.py are in the same folder.
+Download the Weather_Studio script
 
 Open Autodesk Maya.
 
-Go to Windows > General Editors > Script Editor.
+Navigate to Windows > General Editors > Script Editor.
 
 Switch to the Python tab.
 
 Paste the following code:
 
 import runpy
-import os
-
-folder = r"C:\Path\To\Weather_Studio_Maya_Launch"
 
 runpy.run_path(
-    os.path.join(folder, "launch_weather_studio.py")
+    r"C:\Path\To\weather_studio_updated.py"
 )
 
-Replace C:\Path\To\Weather_Studio_Maya_Launch with the location where you extracted the files.
 
-Execute the code to launch Weather Studio.
 
+
+Also you should Replace C:\Path\To\weather_studio_updated.py with the actual location of the downloaded file.
 Example
 
 If the folder is located in your Downloads directory, the path might look like this:
 
-folder = r"C:\Users\YourUsername\Downloads\Weather_Studio_Maya_Launch"
+folder = r"C:\Users\YourUsername\Downloads\Weather_Studio"
 
 Replace YourUsername with your Windows username.
 
